@@ -1,6 +1,6 @@
 # Legal pages
 
-Static site with the privacy policy, terms of use and support pages for the Film Editor app, in English and Vietnamese.
+Static site with the privacy policy, terms of use and support pages for the Deckle app, in English and Vietnamese.
 
 ## Pages
 
